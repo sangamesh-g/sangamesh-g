@@ -110,9 +110,14 @@ I’m currently expanding my knowledge and skills in:
 
 ---
 
+### 📊 GitHub Activity Graph
+[![Sangamesh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=sangamesh-g&theme=react-dark&bg_color=0D1117&color=8E2DE2&line=8E2DE2&point=FFFFFF)](https://github.com/ashutosh00710/github-readme-activity-graph) 
+
+---
 <p align="center">
   <img src="https://visitor-badge.laobi.icu/badge?page_id=sangamesh-g" alt="Visitor Badge"/>
 </p>
-
-⭐ *From [Sangamesh Gulle](https://github.com/sangamesh-g)*  
-💬 *“Keep learning. Keep building. Keep evolving.”*
+<p align="center">
+  💬 *“Keep learning, keep building, keep evolving.”*  
+  <br>✨ *Sangamesh Gulle | Full Stack & ML Enthusiast* ✨
+</p>
