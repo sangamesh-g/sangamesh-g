@@ -88,16 +88,17 @@ I’m currently expanding my knowledge and skills in:
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sangamesh-g&show_icons=true&theme=radical&title_color=8E2DE2&text_color=fff&icon_color=8E2DE2" />
+  <img src="https://github-readme-stats.vercel.app/api?username=sangamesh-g&show_icons=true&theme=tokyonight&title_color=8E2DE2&text_color=fff&icon_color=8E2DE2" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sangamesh-g&theme=radical&fire=8E2DE2&ring=8E2DE2" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sangamesh-g&theme=tokyonight&fire=8E2DE2&ring=8E2DE2" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sangamesh-g&layout=compact&theme=radical&title_color=8E2DE2&text_color=fff" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sangamesh-g&layout=compact&theme=tokyonight&title_color=8E2DE2&text_color=fff" />
 </p>
+
 
 ---
 
