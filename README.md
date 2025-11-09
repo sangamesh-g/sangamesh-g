@@ -16,7 +16,7 @@
 
 I'm a passionate **Python Full Stack Developer** and **Machine Learning enthusiast** who loves building practical AI-driven applications and full-stack web solutions.  
 I enjoy combining **AI, Machine Learning, and Web Development** to solve real-world problems and explore the future of intelligent software systems.
-<!-- 
+
 - 🔭 Currently working on **Full Stack projects** using **Django, React.js, Node.js, and TypeScript**  
 - 🧠 Experienced in **Machine Learning** (NLP, model training, and deployment)  
 - 🐳 Exploring **Docker** for containerization and reproducible environments  
@@ -71,7 +71,6 @@ I’m currently expanding my knowledge and skills in:
 - ☁️ **Cloud & DevOps** – Learning **AWS / GCP**, **CI/CD**, and advanced **Docker orchestration**
 - 🤝 Contributing to **open-source AI & full-stack projects**
 
--->
 ---
 
 ### 🧠 Featured Projects
