@@ -25,7 +25,7 @@ I enjoy combining **AI, Machine Learning, and Web Development** to solve real-wo
 - ⚡ Fun fact: I’m not just learning tech — I’m learning how to make tech learn itself 🤖  
 
 ---
-
+<!--
 ### 🧩 Tech Stack
 
 #### 💻 Languages
@@ -58,7 +58,7 @@ I enjoy combining **AI, Machine Learning, and Web Development** to solve real-wo
 ![Postman](https://img.shields.io/badge/-Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Figma](https://img.shields.io/badge/-Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 ![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
+-->
 ---
 
 ### 🚀 My Future Goals
