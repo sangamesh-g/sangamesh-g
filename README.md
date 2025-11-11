@@ -87,6 +87,7 @@ I’m currently expanding my knowledge and skills in:
 ### 📊 GitHub Overview
 
 <p align="center">
+  
   <img src="https://github-readme-stats.vercel.app/api?username=sangamesh-g&show_icons=true&count_private=true&title_color=8E2DE2&text_color=FFFFFF&icon_color=8E2DE2&bg_color=0D1117&hide_border=true&theme=tokyonight" />
 </p>
 
