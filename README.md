@@ -24,8 +24,10 @@ I enjoy combining **AI, Machine Learning, and Web Development** to solve real-wo
 - 📫 Reach me at: **ghullesangamesh@gmail.com**  
 - ⚡ Fun fact: I’m not just learning tech — I’m learning how to make tech learn itself 🤖  
 
----
 <!--
+
+---
+
 ### 🧩 Tech Stack
 
 #### 💻 Languages
