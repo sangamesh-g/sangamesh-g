@@ -72,11 +72,20 @@ the future of AI-powered software.
 <img src="https://skillicons.dev/icons?i=docker,git,github,linux,postman,vscode" />
 </p>
 
-### AI / Machine Learning
+### 🤖 AI & Machine Learning
 
 <p>
-<img src="https://skillicons.dev/icons?i=pytorch" />
+<img src="https://skillicons.dev/icons?i=python" />
 </p>
+
+- Scikit-Learn
+- Pandas
+- NumPy
+- Machine Learning
+- NLP Fundamentals
+- Ollama
+- Hugging Face
+- AI Agents (Learning)
 
 ---
 
