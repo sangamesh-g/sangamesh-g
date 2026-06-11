@@ -16,6 +16,12 @@
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
+<a href="https://linkedin.com/in/g-sangamesh">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<br>
+
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=sangamesh-g&label=Profile%20Views&color=blueviolet&style=flat-square" />
   <img src="https://img.shields.io/github/followers/sangamesh-g?style=flat-square&color=blue" />
@@ -23,10 +29,6 @@
 </p>
 
 <br>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sangamesh-g&label=Profile%20Views&color=blueviolet&style=for-the-badge" />
-</p>
 
 </div>
 
