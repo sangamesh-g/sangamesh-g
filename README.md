@@ -1,124 +1,210 @@
-<!-- Profile Banner -->
-<img align="center" src="https://raw.githubusercontent.com/saviomartin/saviomartin/master/assets/banner.gif"/>
+<div align="center">
 
-<h1 align="center">👋 Hey, I'm Sangamesh Gulle</h1>
-<h3 align="center">💻 Python Full Stack Developer | 🤖 Machine Learning Enthusiast | 🚀 Future AI Innovator</h3>
+# 👋 Hey, I'm Sangamesh Gulle
 
-<p align="center">
-  <a href="https://github.com/sangamesh-g"><img src="https://img.shields.io/github/followers/sangamesh-g?label=Follow%20Me&style=social" alt="GitHub Followers" /></a>
-  <a href="https://www.linkedin.com/in/g-sangamesh"><img src="https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=linkedin" alt="LinkedIn"/></a>
-  <a href="mailto:ghullesangamesh@gmail.com"><img src="https://img.shields.io/badge/Email-ghullesangamesh%40gmail.com-red?style=flat-square&logo=gmail&logoColor=white"/></a>
+### 🚀 Backend Engineer • FastAPI Developer • AI Agent Builder
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=700&lines=Building+Scalable+Backend+Systems;Exploring+MCP+%26+AI+Agents;FastAPI+%7C+PostgreSQL+%7C+Docker;Always+Learning+Something+New" />
+
+<br>
+
+<a href="mailto:ghullesangamesh@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://github.com/sangamesh-g">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://linkedin.com/in/g-sangamesh">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+## ⚡ About Me
+
+```bash
+$ whoami
+
+Backend Engineer in progress
+
+Focused on:
+├── FastAPI
+├── PostgreSQL
+├── Docker
+├── System Design
+├── MCP (Model Context Protocol)
+└── AI Agents
+
+Mission:
+Building production-grade systems while exploring
+the future of AI-powered software.
+```
+
+---
+
+## 🛠️ Tech Arsenal
+
+### Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,java" />
+</p>
+
+### Backend & APIs
+
+<p>
+<img src="https://skillicons.dev/icons?i=fastapi,django" />
+</p>
+
+### Database
+
+<p>
+<img src="https://skillicons.dev/icons?i=postgres,mysql" />
+</p>
+
+### DevOps & Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=docker,git,github,linux,postman,vscode" />
+</p>
+
+### AI / Machine Learning
+
+<p>
+<img src="https://skillicons.dev/icons?i=pytorch" />
 </p>
 
 ---
 
-### 👨‍💻 About Me
+## 🚧 Currently Building
 
-I'm a passionate **Python Full Stack Developer** and **Machine Learning enthusiast** who loves building practical AI-driven applications and full-stack web solutions.  
-I enjoy combining **AI, Machine Learning, and Web Development** to solve real-world problems and explore the future of intelligent software systems.
+### 🔹 MCP Server Framework
 
-- 🔭 Currently working on **Full Stack projects** using **Django, React.js, Node.js, and TypeScript**  
-- 🧠 Experienced in **Machine Learning** (NLP, model training, and deployment)  
-- 🐳 Exploring **Docker** for containerization and reproducible environments  
-- 💡 I use **AI tools** like *Figma, ChatGPT,* and *automation platforms* to accelerate design and development  
-- 📫 Reach me at: **ghullesangamesh@gmail.com**  
-- ⚡ Fun fact: I’m not just learning tech — I’m learning how to make tech learn itself 🤖  
+Learning and implementing:
 
-<!--
+* JSON-RPC
+* STDIO Transport
+* HTTP Transport
+* Resources
+* Tools
+* Protocol Layer
+* Registry Architecture
 
----
+### 🔹 Production-Grade FastAPI Backend
 
-### 🧩 Tech Stack
+Features:
 
-#### 💻 Languages
-![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![C++](https://img.shields.io/badge/-C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/-Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+* Layered Architecture
+* Authentication
+* PostgreSQL
+* Alembic
+* Docker
+* Caching
+* Background Jobs
+* Observability
 
-#### 🧠 Machine Learning & AI
-![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/-Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Pandas](https://img.shields.io/badge/-Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/-NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/-Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white)
+### 🔹 AI Agents & GenAI Applications
 
-#### 🌐 Web & App Development
-![Django](https://img.shields.io/badge/-Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+Exploring:
 
-#### 🧰 Tools & Platforms
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/-Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Figma](https://img.shields.io/badge/-Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
--->
----
-
-### 🚀 My Future Goals
-
-I’m currently expanding my knowledge and skills in:
-
-- 🌌 **Deep Learning** (CNNs, RNNs, Transformers)
-- 🧠 **Generative AI (GenAI)** – Building AI agents & LLM-based tools
-- 🧩 **AI Agents & Automation** – Connecting APIs and autonomous workflows
-- ☁️ **Cloud & DevOps** – Learning **AWS / GCP**, **CI/CD**, and advanced **Docker orchestration**
-- 🤝 Contributing to **open-source AI & full-stack projects**
+* Agentic Workflows
+* Tool Calling
+* RAG
+* MCP Integration
+* Multi-Agent Systems
 
 ---
 
-### 🧠 Featured Projects
+## 🌟 Featured Projects
 
-| Project | Description | Tech Stack |
-|----------|--------------|------------|
-| 🎓 **EduBOT** | AI-driven mental health & e-learning platform with chatbot | Django, MySQL, Docker |
-| 🎬 **IMDB Sentiment Analysis** | ML model predicting movie review sentiment | Python, Scikit-learn, Pandas |
-| 🧬 **Diabetes Prediction System** | Predictive analytics project for healthcare | Python, Matplotlib, Seaborn, Docker |
-| 🌐 **Full Stack Mini Projects** | Node.js + React + Django based prototypes | Node.js, React, Django, TypeScript |
+### 🎓 EduBOT
+
+AI-powered mental health and e-learning platform.
+
+**Stack:** Django • MySQL • Docker
+
+### 🎬 IMDB Sentiment Analysis
+
+Movie review sentiment prediction using Machine Learning.
+
+**Stack:** Scikit-Learn • Pandas • Python
+
+### 🧬 Diabetes Prediction System
+
+Predictive analytics application for healthcare.
+
+**Stack:** Python • Docker • Machine Learning
 
 ---
 
-### 📊 GitHub Overview
+## 📈 GitHub Analytics
 
 <p align="center">
-  
-  <img src="https://github-readme-stats.vercel.app/api?username=sangamesh-g&show_icons=true&count_private=true&title_color=8E2DE2&text_color=FFFFFF&icon_color=8E2DE2&bg_color=0D1117&hide_border=true&theme=tokyonight" />
-</p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sangamesh-g&langs_count=8&layout=compact&title_color=8E2DE2&text_color=FFFFFF&bg_color=0D1117&hide_border=true&theme=tokyonight" />
-</p>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=sangamesh-g&show_icons=true&theme=tokyonight&hide_border=true"/>
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=sangamesh-g&theme=tokyonight&no-bg=true&margin-w=15&row=1&column=5" />
-</p>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sangamesh-g&layout=compact&theme=tokyonight&hide_border=true"/>
 
-
-
----
-
-### 🤝 Connect With Me
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/g-sangamesh"><img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:ghullesangamesh@gmail.com"><img src="https://img.shields.io/badge/-Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://github.com/sangamesh-g"><img src="https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
 ---
 
-### 📊 GitHub Activity Graph
-[![Sangamesh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=sangamesh-g&theme=react-dark&bg_color=0D1117&color=8E2DE2&line=8E2DE2&point=FFFFFF)](https://github.com/ashutosh00710/github-readme-activity-graph) 
+## 🔥 Contribution Streak
+
+<p align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=sangamesh-g&theme=tokyonight&hide_border=true"/>
+
+</p>
 
 ---
+
+## 📊 Contribution Graph
+
 <p align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=sangamesh-g" alt="Visitor Badge"/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=sangamesh-g&theme=tokyo-night"/>
+
 </p>
+
+---
+
+## 🏆 GitHub Trophies
+
 <p align="center">
-  💬 *“Keep learning, keep building, keep evolving.”*  
-  <br>✨ *Sangamesh Gulle | Full Stack & ML Enthusiast* ✨
+
+<img src="https://github-profile-trophy.vercel.app/?username=sangamesh-g&theme=tokyonight&row=1&column=7&no-frame=true"/>
+
 </p>
+
+---
+
+## 💡 Current Learning Journey
+
+```text
+Operating Systems
+        ↓
+Networking
+        ↓
+Backend Internals
+        ↓
+MCP Protocol
+        ↓
+AI Agents
+        ↓
+Production Engineering
+```
+
+---
+
+<div align="center">
+
+### 🚀 Building Systems. Exploring AI. Learning Every Day.
+
+⭐ If you like my work, consider following my journey.
+
+</div>
