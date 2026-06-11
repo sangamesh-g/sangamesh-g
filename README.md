@@ -4,21 +4,24 @@
 
 ### 🚀 Backend Engineer • FastAPI Developer • AI Agent Builder
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=700&lines=Building+Scalable+Backend+Systems;Exploring+MCP+%26+AI+Agents;FastAPI+%7C+PostgreSQL+%7C+Docker;Always+Learning+Something+New" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=700&lines=Building+Scalable+Backend+Systems;Exploring+MCP+%26+AI+Agents;FastAPI+%7C+Django+%7C+PostgreSQL;Always+Learning+Something+New" />
 
 <br>
 
 <a href="mailto:ghullesangamesh@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
+&nbsp;&nbsp;&nbsp;
 
 <a href="https://github.com/sangamesh-g">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
+&nbsp;&nbsp;&nbsp;
 
 <a href="https://linkedin.com/in/g-sangamesh">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
+&nbsp;&nbsp;&nbsp;
 
 <br>
 <br>
