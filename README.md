@@ -16,9 +16,17 @@
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<a href="https://linkedin.com/in/g-sangamesh">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=sangamesh-g&label=Profile%20Views&color=blueviolet&style=flat-square" />
+  <img src="https://img.shields.io/github/followers/sangamesh-g?style=flat-square&color=blue" />
+  <img src="https://img.shields.io/github/stars/sangamesh-g?style=flat-square" />
+</p>
+
+<br>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=sangamesh-g&label=Profile%20Views&color=blueviolet&style=for-the-badge" />
+</p>
 
 </div>
 
@@ -182,13 +190,9 @@ Predictive analytics application for healthcare.
 
 ---
 
-## 🏆 GitHub Trophies
+## 🐍 Contribution Snake
 
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=sangamesh-g&theme=tokyonight&row=1&column=7&no-frame=true"/>
-
-</p>
+![Snake animation](https://github.com/sangamesh-g/sangamesh-g/blob/output/github-contribution-grid-snake.svg)
 
 ---
 
