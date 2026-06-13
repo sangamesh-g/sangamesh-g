@@ -142,28 +142,6 @@ Exploring:
 
 ---
 
-## 🌟 Featured Projects
-
-### 🎓 EduBOT
-
-AI-powered mental health and e-learning platform.
-
-**Stack:** Django • MySQL • Docker
-
-### 🎬 IMDB Sentiment Analysis
-
-Movie review sentiment prediction using Machine Learning.
-
-**Stack:** Scikit-Learn • Pandas • Python
-
-### 🧬 Diabetes Prediction System
-
-Predictive analytics application for healthcare.
-
-**Stack:** Python • Docker • Machine Learning
-
----
-
 ## 📈 GitHub Analytics
 
 <p align="center">
