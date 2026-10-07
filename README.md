@@ -142,6 +142,22 @@ Exploring:
 
 ---
 
+## 🏆 LeetCode Badges
+
+<p align="center">
+
+<a href="https://leetcode.com/medal/?showImg=0&id=10655330&isLevel=false">
+  <img src="./assets/leetcode-100.gif" width="150"/>
+</a>
+
+<a href="https://leetcode.com/medal/?showImg=0&id=10880841&isLevel=false">
+  <img src="./assets/leetcode-50.gif" width="150"/>
+</a>
+
+</p>
+
+---
+
 ## 📈 GitHub Analytics
 
 <p align="center">
