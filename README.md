@@ -105,10 +105,8 @@ Exploring agentic workflows, tool calling, retrieval-augmented generation (RAG),
 
 ## GitHub analytics
 
-<p align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=sangamesh-g&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub statistics for Sangamesh" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sangamesh-g&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" alt="Most-used repository languages" />
-</p>
+![GitHub statistics](./assets/github-profile/stats.svg)
+![Most-used repository languages](./assets/github-profile/top-langs.svg)
 
 ### Contribution streak
 
@@ -118,13 +116,11 @@ Exploring agentic workflows, tool calling, retrieval-augmented generation (RAG),
 
 ### Contribution graph
 
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sangamesh-g&amp;theme=tokyo-night" width="100%" alt="GitHub activity graph" />
-</p>
+![GitHub contribution graph](./assets/github-profile/contrib-3d.svg)
 
 ### Contribution snake
 
-<p align="center"><img src="https://raw.githubusercontent.com/sangamesh-g/sangamesh-g/output/github-contribution-grid-snake.svg" width="100%" alt="Animated snake moving through Sangamesh’s GitHub contributions" /></p>
+![Animated GitHub contribution snake](./assets/github-profile/snake.svg)
 
 ---
 
